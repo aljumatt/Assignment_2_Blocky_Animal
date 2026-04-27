@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <title>Blocky Ox</title>
+</head>
+
+<body onload="main()">
+  <canvas id="webgl" width="400" height="400">
+    Please use a browser that supports "canvas"
+  </canvas>
+  <p>
+    <label id="preformance"></label>
+  <p>
+    <button type="button" id="pokeButton">Poke</button>
+  <p>
+    Tail Controlls:
+  <p>
+    * Animation: <button type="button" id="animationTailOnButton">ON</button>
+    <button type="button" id="animationTailOffButton">OFF</button>
+  <p>
+    * Tail Base: <input type="range" min="0" max="45" value="10" class="slider" id="tailBaseSlide">
+    Tail Mid: <input type="range" min="-45" max="45" value="-10" class="slider" id="tailMidSlide">
+    tuff: <input type="range" min="-20" max="20" value="0" class="slider" id="tailTuffSlide">
+  <p>
+    leg Controlls:
+  <p>
+    * Animation: <button type="button" id="animationLegsOnButton">ON</button>
+    <button type="button" id="animationLegsOffButton">OFF</button>
+  <p>
+    * Front Left: <input type="range" min="-90" max="90" value="0" class="slider" id="flSlide">
+    Front Right: <input type="range" min="-90" max="90" value="0" class="slider" id="frSlide">
+    Back Left: <input type="range" min="-90" max="90" value="0" class="slider" id="blSlide">
+    Back Right: <input type="range" min="-90" max="90" value="0" class="slider" id="brSlide">
+  <p>
+    Head Controlls:
+  <p>
+    * Animation: <button type="button" id="animationHeadOnButton">ON</button>
+    <button type="button" id="animationHeadOffButton">OFF</button>
+  <p>
+    * Head: <input type="range" min="-10" max="15" value="10" class="slider" id="headSlide">
+    Horns: <input type="range" min="0" max="30" value="20" class="slider" id="hornSlide">
+  <p>
+    Body Controlls:
+  <p>
+    * Animation: <button type="button" id="animationBodyOnButton">ON</button>
+    <button type="button" id="animationBodyOffButton">OFF</button>
+  <p>
+    * Torso: <input type="range" min="-45" max="45" value="0" class="slider" id="bodySlide">
+  <p>
+    Camera controlls:
+  <p>
+    * Camera Angle X <input type="range" min="-180" max="180" value="0" class="slider" id="angleSlideX">
+    <label id="angleXText">0</label>
+  <p>
+    * Camera Angle Y <input type="range" min="-180" max="180" value="0" class="slider" id="angleSlideY">
+    <label id="angleYText">0</label>
+  <p>
+
+
+    <script src="lib/webgl-utils.js"></script>
+    <script src="lib/webgl-debug.js"></script>
+    <script src="lib/cuon-utils.js"></script>
+    <script src="lib/cuon-matrix.js"></script>
+    <script src="Triangle.js"></script>
+    <script src="Circle.js"></script>
+    <script src="Cube.js"></script>
+    <script src="Cone.js"></script>
+    <script src="Point.js"></script>
+    <script src="Cylinder.js"></script>
+    <script src="BlockyAnimal.js"></script>
+</body>
+
+</html>
